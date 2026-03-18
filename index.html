@@ -1,0 +1,1016 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Story - Rizky & Sayang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg1: #0f1020;
+        --bg2: #1c1f3a;
+        --pink: #ff6fae;
+        --pink2: #ff9fc9;
+        --white: #ffffff;
+        --soft: #f8f1f7;
+        --glass: rgba(255, 255, 255, 0.12);
+        --glass-border: rgba(255, 255, 255, 0.18);
+        --shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+        --text: #fdfdfd;
+        --muted: #e8d9e5;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, var(--bg1), var(--bg2));
+        color: var(--text);
+        overflow-x: hidden;
+        position: relative;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background:
+          radial-gradient(
+            circle at 15% 20%,
+            rgba(255, 111, 174, 0.18),
+            transparent 25%
+          ),
+          radial-gradient(
+            circle at 80% 30%,
+            rgba(255, 159, 201, 0.15),
+            transparent 25%
+          ),
+          radial-gradient(
+            circle at 50% 80%,
+            rgba(255, 255, 255, 0.06),
+            transparent 25%
+          );
+        z-index: -2;
+      }
+
+      .hearts {
+        position: fixed;
+        inset: 0;
+        overflow: hidden;
+        pointer-events: none;
+        z-index: -1;
+      }
+
+      .heart {
+        position: absolute;
+        width: 18px;
+        height: 18px;
+        background: rgba(255, 111, 174, 0.7);
+        transform: rotate(45deg);
+        animation: floatHeart linear infinite;
+        border-radius: 3px;
+        filter: blur(0.2px);
+      }
+
+      .heart::before,
+      .heart::after {
+        content: "";
+        position: absolute;
+        width: 18px;
+        height: 18px;
+        background: rgba(255, 111, 174, 0.7);
+        border-radius: 50%;
+      }
+
+      .heart::before {
+        top: -9px;
+        left: 0;
+      }
+
+      .heart::after {
+        left: -9px;
+        top: 0;
+      }
+
+      @keyframes floatHeart {
+        0% {
+          transform: translateY(100vh) rotate(45deg) scale(0.8);
+          opacity: 0;
+        }
+        10% {
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(-20vh) rotate(45deg) scale(1.2);
+          opacity: 0;
+        }
+      }
+
+      nav {
+        position: fixed;
+        top: 16px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: min(92%, 1100px);
+        z-index: 1000;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 20px;
+        padding: 12px 18px;
+        box-shadow: var(--shadow);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .logo {
+        font-family: "Great Vibes", cursive;
+        font-size: 1.8rem;
+        color: #fff;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+
+      .nav-links a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 0.92rem;
+        opacity: 0.9;
+        transition: 0.3s;
+      }
+
+      .nav-links a:hover {
+        color: var(--pink2);
+      }
+
+      section {
+        width: min(92%, 1100px);
+        margin: 0 auto;
+        padding: 100px 0;
+      }
+
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        position: relative;
+        padding-top: 130px;
+      }
+
+      .glass {
+        background: var(--glass);
+        border: 1px solid var(--glass-border);
+        backdrop-filter: blur(14px);
+        border-radius: 28px;
+        box-shadow: var(--shadow);
+      }
+
+      .hero-card {
+        width: 100%;
+        padding: 50px 28px;
+      }
+
+      .hero h1 {
+        font-family: "Great Vibes", cursive;
+        font-size: clamp(3rem, 8vw, 6rem);
+        line-height: 1.1;
+        margin-bottom: 12px;
+        color: #fff;
+      }
+
+      .hero p {
+        color: var(--muted);
+        max-width: 700px;
+        margin: 0 auto 28px;
+        font-size: clamp(1rem, 2.5vw, 1.2rem);
+      }
+
+      .couple-name {
+        font-size: clamp(1.2rem, 3vw, 2rem);
+        font-weight: 600;
+        color: var(--pink2);
+        margin-bottom: 16px;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 14px 26px;
+        border-radius: 999px;
+        background: linear-gradient(135deg, var(--pink), var(--pink2));
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        box-shadow: 0 8px 20px rgba(255, 111, 174, 0.35);
+        transition: 0.3s;
+        border: none;
+        cursor: pointer;
+      }
+
+      .btn:hover {
+        transform: translateY(-3px) scale(1.02);
+        box-shadow: 0 14px 28px rgba(255, 111, 174, 0.45);
+      }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .section-title h2 {
+        font-size: clamp(2rem, 5vw, 3rem);
+        font-family: "Great Vibes", cursive;
+        color: var(--pink2);
+        margin-bottom: 8px;
+      }
+
+      .section-title p {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .about-card {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        padding: 24px;
+      }
+
+      .about-img {
+        width: 100%;
+        min-height: 320px;
+        border-radius: 22px;
+        object-fit: cover;
+        background: #2a2d4f;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .about-text {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 16px;
+      }
+
+      .about-text h3 {
+        font-size: 1.6rem;
+        color: #fff;
+      }
+
+      .about-text p {
+        color: var(--muted);
+        line-height: 1.8;
+      }
+
+      .countdown-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px;
+        margin-top: 24px;
+      }
+
+      .count-card {
+        padding: 24px;
+        text-align: center;
+        border-radius: 24px;
+      }
+
+      .count-card h3 {
+        font-size: clamp(1.8rem, 5vw, 3rem);
+        color: var(--pink2);
+        margin-bottom: 6px;
+      }
+
+      .count-card p {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .timeline {
+        position: relative;
+        margin-top: 20px;
+        padding-left: 20px;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 14px;
+        top: 0;
+        width: 3px;
+        height: 100%;
+        background: linear-gradient(var(--pink), transparent);
+        border-radius: 10px;
+      }
+
+      .timeline-item {
+        position: relative;
+        margin-bottom: 24px;
+        padding-left: 36px;
+      }
+
+      .timeline-item::before {
+        content: "";
+        position: absolute;
+        left: 4px;
+        top: 10px;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--pink), var(--pink2));
+        box-shadow: 0 0 0 5px rgba(255, 111, 174, 0.15);
+      }
+
+      .timeline-card {
+        padding: 20px;
+        border-radius: 22px;
+      }
+
+      .timeline-date {
+        font-size: 0.85rem;
+        color: var(--pink2);
+        margin-bottom: 8px;
+        font-weight: 600;
+      }
+
+      .timeline-card h4 {
+        margin-bottom: 8px;
+        font-size: 1.1rem;
+      }
+
+      .timeline-card p {
+        color: var(--muted);
+        line-height: 1.7;
+        font-size: 0.95rem;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        margin-top: 25px;
+      }
+
+      .gallery-item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 22px;
+        cursor: pointer;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        background: #2a2d4f;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        display: block;
+        transition: 0.5s;
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.08);
+      }
+
+      .gallery-caption {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 16px;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+        font-size: 0.9rem;
+      }
+
+      .letter-card {
+        padding: 30px;
+        line-height: 1.9;
+        font-size: 1rem;
+        color: var(--soft);
+      }
+
+      .letter-card p {
+        margin-bottom: 14px;
+      }
+
+      .signature {
+        margin-top: 18px;
+        font-family: "Great Vibes", cursive;
+        font-size: 2rem;
+        color: var(--pink2);
+      }
+
+      .playlist-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        margin-top: 25px;
+      }
+
+      .song-card {
+        padding: 22px;
+        border-radius: 22px;
+        text-align: center;
+      }
+
+      .song-card h4 {
+        color: #fff;
+        margin-bottom: 8px;
+      }
+
+      .song-card p {
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .bucket-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+        margin-top: 25px;
+      }
+
+      .bucket-item {
+        padding: 20px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: #fff;
+      }
+
+      .check {
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--pink), var(--pink2));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.8rem;
+        flex-shrink: 0;
+      }
+
+      .closing {
+        text-align: center;
+        padding-bottom: 120px;
+      }
+
+      .closing-card {
+        padding: 40px 24px;
+      }
+
+      .closing h2 {
+        font-family: "Great Vibes", cursive;
+        font-size: clamp(2.5rem, 7vw, 4.5rem);
+        color: #fff;
+        margin-bottom: 12px;
+      }
+
+      .closing p {
+        color: var(--muted);
+        max-width: 700px;
+        margin: 0 auto 24px;
+        line-height: 1.8;
+      }
+
+      .footer {
+        text-align: center;
+        color: rgba(255, 255, 255, 0.7);
+        padding: 0 0 40px;
+        font-size: 0.9rem;
+      }
+
+      /* Lightbox */
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.88);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+        padding: 20px;
+      }
+
+      .lightbox.active {
+        display: flex;
+      }
+
+      .lightbox img {
+        max-width: 90%;
+        max-height: 80vh;
+        border-radius: 18px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+      }
+
+      .lightbox-close {
+        position: absolute;
+        top: 20px;
+        right: 25px;
+        font-size: 2rem;
+        color: #fff;
+        cursor: pointer;
+      }
+
+      .music-btn {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        z-index: 1000;
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        border: none;
+        cursor: pointer;
+        background: linear-gradient(135deg, var(--pink), var(--pink2));
+        color: #fff;
+        font-size: 1.2rem;
+        box-shadow: 0 10px 25px rgba(255, 111, 174, 0.35);
+      }
+
+      @media (max-width: 900px) {
+        .about-card {
+          grid-template-columns: 1fr;
+        }
+
+        .countdown-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .gallery-grid,
+        .playlist-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .bucket-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 600px) {
+        nav {
+          padding: 10px 14px;
+        }
+
+        .logo {
+          font-size: 1.5rem;
+        }
+
+        .nav-links {
+          display: none;
+        }
+
+        section {
+          padding: 80px 0;
+        }
+
+        .hero-card {
+          padding: 36px 18px;
+        }
+
+        .countdown-grid,
+        .gallery-grid,
+        .playlist-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .gallery-item img {
+          height: 240px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Floating Hearts -->
+    <div class="hearts" id="hearts"></div>
+
+    <!-- Navbar -->
+    <nav>
+      <div class="logo">Our Story</div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang</a>
+        <a href="#countdown">Hari Kita</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#letter">Surat</a>
+        <a href="#playlist">Playlist</a>
+        <a href="#bucket">Wishlist</a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-card glass">
+        <div class="couple-name">Rizky ❤️ Grace</div>
+        <h1>Welcome To Our Story</h1>
+        <p>
+          Setiap foto punya cerita, setiap momen punya arti, dan setiap hari
+          bersamamu selalu jadi bagian terindah dalam hidupku.
+        </p>
+        <a href="#about" class="btn">Lihat Kenangan Kita 💖</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-title">
+        <h2>Awal Cerita Kita</h2>
+        <p>Tempat di mana semua momen indah dimulai.</p>
+      </div>
+
+      <div class="about-card glass">
+        <img src="img/FOTO1.jpg" alt="Foto Couple" class="about-img" />
+        <div class="about-text">
+          <h3>Rizky & Grace ✨</h3>
+          <p>
+            Semua berawal dari obrolan sederhana, lalu berubah jadi cerita yang
+            tidak pernah ingin aku akhiri. Bersamamu, hari-hari biasa terasa
+            lebih indah, dan momen kecil jadi kenangan besar yang selalu ingin
+            aku simpan.
+          </p>
+          <p>
+            Website ini dibuat untuk menyimpan jejak cerita kita, supaya kapan
+            pun kita ingin mengingat semuanya, kita tinggal kembali ke sini dan
+            tersenyum bersama. 💕
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section id="countdown">
+      <div class="section-title">
+        <h2>Hari Bersama</h2>
+        <p>Sejak hari spesial itu, waktu terasa lebih bermakna.</p>
+      </div>
+
+      <div class="countdown-grid">
+        <div class="count-card glass">
+          <h3 id="days">0</h3>
+          <p>Hari</p>
+        </div>
+        <div class="count-card glass">
+          <h3 id="hours">0</h3>
+          <p>Jam</p>
+        </div>
+        <div class="count-card glass">
+          <h3 id="minutes">0</h3>
+          <p>Menit</p>
+        </div>
+        <div class="count-card glass">
+          <h3 id="seconds">0</h3>
+          <p>Detik</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="timeline">
+      <div class="section-title">
+        <h2>Jejak Kenangan</h2>
+        <p>Perjalanan kecil yang jadi bagian besar di hati.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-card glass">
+            <div class="timeline-date">17 Agustus 2025</div>
+            <h4>Pertama Kali Kenal 💬</h4>
+            <p>
+              Hari di mana semuanya dimulai. Dari obrolan kecil dan pertama kali
+              saya melihat wanita tercantik, dan sampai akhirnya jadi cerita
+              besar yang aku syukuri.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-card glass">
+            <div class="timeline-date">30 Agustus 2025</div>
+            <h4>Pertama Kali Jalan Bareng 🌙</h4>
+            <p>
+              Momen sederhana, tapi rasanya beda banget dengan wanita yang yang
+              pernah ada di hidup ku cuma kamu lah yang berbeda. Sejak itu aku
+              tahu, ada sesuatu yang spesial di antara kita,walau saat itu kita
+              hanya mau niat untuk ngumpul" sama temen temen tapi di situ lah
+              kesempatan aku untuk mendekati Kamu.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-card glass">
+            <div class="timeline-date">17 September 2025</div>
+            <h4>Hari Jadian ❤️</h4>
+            <p>
+              Hari yang selalu akan aku ingat. Hari di mana aku resmi punya
+              alasan baru untuk tersenyum setiap hari dan hari dimana adalah
+              hari spesial bagi ku.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-card glass">
+            <div class="timeline-date">13 november 2025</div>
+            <h4>Foto Pertama Kita 📸</h4>
+            <p>
+              Foto yang mungkin terlihat biasa, tapi buat aku itu salah satu
+              kenangan paling manis yang pernah ada.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <div class="section-title">
+        <h2>Galeri Kenangan</h2>
+        <p>Klik foto untuk lihat lebih besar 💕</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="img/FOTO PERTAMA.jpg" alt="Kenangan 1" />
+          <div class="gallery-caption">Hari pertama Kami PPKMB ✨</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="img/FORO KEDUA.jpg" alt="Kenangan 2" />
+          <div class="gallery-caption">Senyummu selalu jadi favoritku 💖</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="img/FOTO KETIGA.jpg" alt="Kenangan 3" />
+          <div class="gallery-caption">
+            Momen sederhana, rasa bahagia besar 🌸
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="img/AIR TERJUN.jpg" alt="Kenangan 4" />
+          <div class="gallery-caption">Hari random tapi paling berkesan 🌙</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="img/TES.jpg" alt="Kenangan 5" />
+          <div class="gallery-caption">Kamu cantik banget di sini 😭❤️</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="img/PANTAI.jpg" alt="Kenangan 6" />
+          <div class="gallery-caption">Semoga kita terus begini, ya 💞</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LETTER -->
+    <section id="letter">
+      <div class="section-title">
+        <h2>Surat Untuk Kamu</h2>
+        <p>Hal yang mungkin sulit diucapkan, tapi mudah ditulis dari hati.</p>
+      </div>
+
+      <div class="letter-card glass">
+        <p>Hai sayang,</p>
+        <p>
+          Terima kasih sudah hadir di hidup aku. Dari semua hal yang pernah
+          datang dan pergi, kamu adalah salah satu alasan kenapa aku percaya
+          kalau kebahagiaan itu nyata.
+        </p>
+        <p>
+          Bersamamu, hal-hal kecil terasa lebih hangat. Obrolan singkat jadi
+          candu, senyumanmu jadi rumah, dan kehadiranmu selalu bikin semuanya
+          terasa lebih tenang.
+        </p>
+        <p>
+          Aku nggak tahu masa depan akan seperti apa, tapi kalau ada kamu di
+          sana, aku rasa semuanya akan terasa lebih mudah untuk dijalani.
+        </p>
+        <p>
+          Semoga website kecil ini bisa jadi tempat kita kembali kapan pun kita
+          rindu pada momen-momen indah yang pernah kita lewati bersama. 💖
+        </p>
+        <div class="signature">- Dari Aku, Untuk Kamu 💌</div>
+      </div>
+    </section>
+
+    <!-- PLAYLIST -->
+    <section id="playlist">
+      <div class="section-title">
+        <h2>Lagu Tentang Kita</h2>
+        <p>Lagu yang selalu bikin ingat satu sama lain 🎵</p>
+      </div>
+
+      <div class="playlist-grid">
+        <div class="song-card glass">
+          <h4>Lagu Pertama</h4>
+          <p>
+            <strong>Komang - Raim Laode</strong><br />Lagu yang pelan-pelan
+            bikin aku sadar kalau kamu adalah orang yang spesial di hidupku 💖
+          </p>
+        </div>
+
+        <div class="song-card glass">
+          <h4>Lagu Kenangan</h4>
+          <p>
+            <strong>Sempurna - Andra and The Backbone</strong><br />Setiap kali
+            lagu ini diputar, aku selalu merasa beruntung karena punya kamu ✨
+          </p>
+        </div>
+
+        <div class="song-card glass">
+          <h4>Lagu Masa Depan</h4>
+          <p>
+            <strong>Perfect - Ed Sheeran</strong><br />Semoga lagu ini jadi
+            saksi perjalanan panjang kita, hari ini sampai nanti 💞
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUCKET LIST -->
+    <section id="bucket">
+      <div class="section-title">
+        <h2>Wishlist Kita</h2>
+        <p>
+          Karena cerita kita belum selesai, masih banyak momen yang mau dibuat
+          🌍
+        </p>
+      </div>
+
+      <div class="bucket-grid">
+        <div class="bucket-item glass">
+          <div class="check">✓</div>
+          <span>Nonton sunset bareng di tempat indah</span>
+        </div>
+        <div class="bucket-item glass">
+          <div class="check">✓</div>
+          <span>Foto booth couple yang lucu</span>
+        </div>
+        <div class="bucket-item glass">
+          <div class="check">✓</div>
+          <span>Jalan malam naik motor sambil cerita random</span>
+        </div>
+        <div class="bucket-item glass">
+          <div class="check">✓</div>
+          <span>healing Ke Kebun Srowberry</span>
+        </div>
+        <div class="bucket-item glass">
+          <div class="check">✓</div>
+          <span>Makan di tempat favorit yang belum pernah dicoba</span>
+        </div>
+        <div class="bucket-item glass">
+          <div class="check">✓</div>
+          <span>Bikin lebih banyak kenangan manis bersama 💖</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing">
+      <div class="closing-card glass">
+        <h2>Forever Us</h2>
+        <p>
+          Terima kasih sudah jadi bagian terindah dalam hidupku. Kalau suatu
+          saat kita rindu pada semua momen ini, semoga website kecil ini bisa
+          mengingatkan bahwa kita pernah—dan semoga akan terus—bahagia bersama.
+          💕
+        </p>
+        <a href="#home" class="btn">Lihat Lagi Cerita Kita 💞</a>
+      </div>
+    </section>
+
+    <div class="footer">Made with ❤️ by Rizky for someone special</div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <span class="lightbox-close" id="closeLightbox">&times;</span>
+      <img src="" alt="Preview" id="lightboxImg" />
+    </div>
+
+    <!-- Music Button -->
+    <button class="music-btn" id="musicBtn">🎵</button>
+
+    <!-- Audio -->
+    <audio id="bgMusic" loop>
+      <source src="music/music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script>
+      // =========================
+      // GANTI TANGGAL JADIAN DI SINI
+      // Format: Tahun, Bulan-1, Tanggal, Jam, Menit, Detik
+      // Contoh 14 Feb 2025 = new Date(2025, 1, 14, 0, 0, 0)
+      // =========================
+      const anniversaryDate = new Date(2025, 9, 17, 0, 0, 0);
+
+      function updateCountdown() {
+        const now = new Date();
+        const diff = now - anniversaryDate;
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        document.getElementById("days").textContent = days >= 0 ? days : 0;
+        document.getElementById("hours").textContent = hours >= 0 ? hours : 0;
+        document.getElementById("minutes").textContent =
+          minutes >= 0 ? minutes : 0;
+        document.getElementById("seconds").textContent =
+          seconds >= 0 ? seconds : 0;
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // Floating hearts generator
+      const heartsContainer = document.getElementById("hearts");
+      function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+
+        const size = Math.random() * 12 + 10;
+        heart.style.width = size + "px";
+        heart.style.height = size + "px";
+
+        // update pseudo matching look by scaling
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = Math.random() * 5 + 6 + "s";
+        heart.style.opacity = Math.random();
+
+        heartsContainer.appendChild(heart);
+
+        setTimeout(() => {
+          heart.remove();
+        }, 12000);
+      }
+
+      setInterval(createHeart, 500);
+
+      // Lightbox Gallery
+      const galleryImages = document.querySelectorAll(".gallery-item img");
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightboxImg");
+      const closeLightbox = document.getElementById("closeLightbox");
+
+      galleryImages.forEach((img) => {
+        img.addEventListener("click", () => {
+          lightbox.classList.add("active");
+          lightboxImg.src = img.src;
+        });
+      });
+
+      closeLightbox.addEventListener("click", () => {
+        lightbox.classList.remove("active");
+      });
+
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) {
+          lightbox.classList.remove("active");
+        }
+      });
+
+      // Music Toggle
+      const musicBtn = document.getElementById("musicBtn");
+      const bgMusic = document.getElementById("bgMusic");
+      let isPlaying = false;
+
+      musicBtn.addEventListener("click", () => {
+        if (!bgMusic.querySelector("source")) {
+          alert("Tambahkan file lagu kalian dulu di bagian <audio> ya 💖");
+          return;
+        }
+
+        if (isPlaying) {
+          bgMusic.pause();
+          musicBtn.textContent = "🎵";
+        } else {
+          bgMusic.play();
+          musicBtn.textContent = "⏸";
+        }
+        isPlaying = !isPlaying;
+      });
+    </script>
+  </body>
+</html>
